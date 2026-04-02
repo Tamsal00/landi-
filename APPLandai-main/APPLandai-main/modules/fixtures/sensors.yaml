@@ -1,0 +1,34 @@
+- model: modules.Sensor
+  pk: 1
+  fields:
+    name: "Landsat"
+    available_from: "1999-04-15"
+    description: "Sensor satelital para monitoreo de la Tierra."
+
+- model: modules.Sensor
+  pk: 2
+  fields:
+    name: "Sentinel-1"
+    available_from: "2014-10-03"
+    description: "Sensor satelital para monitoreo de la Tierra."
+
+- model: modules.Sensor
+  pk: 3
+  fields:
+    name: "Sentinel-2"
+    available_from: "2016-06-20"
+    description: "Sensor satelital para monitoreo de la Tierra."
+
+- model: modules.Sensor
+  pk: 4
+  fields:
+    name: "PlanetScope"
+    available_from: "2016-06-20"
+    description: "Sensor satelital para monitoreo de la Tierra."
+
+- model: modules.Sensor
+  pk: 5
+  fields:
+    name: "Planet Scope NICFI + Sentinel 2"
+    available_from: "2016-06-20"
+    description: "Sensor satelital para monitoreo de la Tierra."

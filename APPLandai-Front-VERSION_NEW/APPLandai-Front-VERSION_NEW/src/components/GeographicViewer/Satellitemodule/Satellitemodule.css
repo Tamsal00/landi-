@@ -1,0 +1,101 @@
+:root {
+  --blue-main: #087e99;
+  --gray-main: #424e58;
+  --blue-green-secondary: #358189;
+  --gray-secondary: #bdc5cb;
+}
+.satellite-module {
+    background-color: #f8f9fa;
+    border-radius: 2px;
+  }
+  
+  .field {
+    margin-bottom: 12px;
+  }
+  
+  .date-fields {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .date-button {
+    width: 100%;
+    justify-content: start;
+  }
+  
+  .submit-button {
+    width: 100%;
+    background-color: #087e99;
+    color: white;
+  }
+  
+  .submit-button:hover {
+    background-color: #358189;
+  }
+  .modal-content{
+    min-width: 600px;
+  }
+  .container-geojson{
+    max-height: "300px";
+    overflow-y: "auto";
+    background: "#f4f4f4";
+    padding: "10px";
+    border-radius: "5px";
+    border: "1px solid #ccc";
+    margin-top:1rem;
+  }
+  pre{
+    white-space: "pre-wrap";
+    word-break: "break-word";
+    font-size: .8rem;
+    font-family: "arial";
+  }
+
+  .tooltip-container {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+  }
+  
+  .tooltip-text {
+    visibility: hidden;
+    width: 200px;
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+  
+    position: absolute;
+    z-index: 1;
+    bottom: 125%; /* Muestra arriba del elemento */
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+  }
+  
+  .tooltip-container:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+  }
+  .disabled{
+    opacity: 0.3;
+    pointer-events: none;
+  }
+
+  
+.btn-primary,
+.btn-secondary {
+  border: none;
+  background-color: var(--blue-green-secondary) !important;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  background-color: var(--gray-secondary) !important;
+}

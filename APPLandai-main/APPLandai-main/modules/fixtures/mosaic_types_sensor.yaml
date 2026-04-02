@@ -1,0 +1,62 @@
+- model: modules.SensorMosaicType
+  pk: 1
+  fields:
+    sensor_id: 1
+    mosaic_type_id: 1
+- model: modules.SensorMosaicType
+  pk: 2
+  fields:
+    sensor_id: 2
+    mosaic_type_id: 1
+
+- model: modules.SensorMosaicType
+  pk: 3
+  fields:
+    sensor_id: 4
+    mosaic_type_id: 1
+- model: modules.SensorMosaicType
+  pk: 4
+  fields:
+    sensor_id: 5
+    mosaic_type_id: 1
+
+- model: modules.SensorMosaicType
+  pk: 5
+  fields:
+    sensor_id: 1
+    mosaic_type_id: 2
+
+- model: modules.SensorMosaicType
+  pk: 6
+  fields:
+    sensor_id: 2
+    mosaic_type_id: 2
+
+- model: modules.SensorMosaicType
+  pk: 7
+  fields:
+    sensor_id: 4
+    mosaic_type_id: 2
+
+- model: modules.SensorMosaicType
+  pk: 8
+  fields:
+    sensor_id: 5
+    mosaic_type_id: 2
+- model: modules.SensorMosaicType
+  pk: 9
+  fields:
+    sensor_id: 3
+    mosaic_type_id: 3
+
+- model: modules.SensorMosaicType
+  pk: 10
+  fields:
+    sensor_id: 3
+    mosaic_type_id: 4
+
+- model: modules.SensorMosaicType
+  pk: 11
+  fields:
+    sensor_id: 3
+    mosaic_type_id: 5

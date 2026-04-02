@@ -1,0 +1,59 @@
+- model: accounts.country
+  pk: 1
+  fields:
+    name: "Colombia"
+    code: "COL"
+
+- model: accounts.country
+  pk: 2
+  fields:
+    name: "United States"
+    code: "USA"
+
+- model: accounts.country
+  pk: 3
+  fields:
+    name: "Mexico"
+    code: "MEX"
+
+- model: accounts.country
+  pk: 4
+  fields:
+    name: "Argentina"
+    code: "ARG"
+
+- model: accounts.country
+  pk: 5
+  fields:
+    name: "Brazil"
+    code: "BRA"
+
+- model: accounts.country
+  pk: 6
+  fields:
+    name: "Canada"
+    code: "CAN"
+
+- model: accounts.country
+  pk: 7
+  fields:
+    name: "Germany"
+    code: "DEU"
+
+- model: accounts.country
+  pk: 8
+  fields:
+    name: "France"
+    code: "FRA"
+
+- model: accounts.country
+  pk: 9
+  fields:
+    name: "India"
+    code: "IND"
+
+- model: accounts.country
+  pk: 10
+  fields:
+    name: "Japan"
+    code: "JPN"

@@ -1,0 +1,145 @@
+:root {
+  --blue-main: #087e99;
+  --gray-main: #424e58;
+  --blue-green-secondary: #358189;
+  --gray-secondary: #bdc5cb;
+  --white: #ffffff;
+}
+
+
+.sidebar-active {
+  height: calc (100vh - 80px);
+  transition: width 0.3s ease-in-out;
+  border-right: 1px solid var(--gray-secondary);
+  overflow: hidden;
+  background-color: #f8f9fa;
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+
+}
+.sidebar-open{
+  width: 200px;
+}
+.sidebar-closed{
+  width: 60px;
+}
+
+.sidebar-header {
+  display: flex;
+  padding: 10px;
+}
+
+.sidebar-menu {
+  padding: 10px;
+}
+
+.sidebar-btn {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border: none;
+  background-color: transparent;
+  color: var(--gray-main);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar-btn:hover, .btn-outline-secondary:hover {
+  background-color: var(--blue-green-secondary);
+  color: var(--white);
+  opacity: 0.6;
+}
+
+.sidebar-btn.active {
+  background-color: var(--blue-green-secondary); /* Color de fondo del botón activo */
+  color: var(--white); /* Letra blanca */
+
+}
+
+.sidebar-content {
+  background: #f8f9fa;
+  border-top: 1px solid #ddd;
+  padding: 5px;
+}
+
+.btn-outline-secondary {
+  text-align: left;
+  padding: 10px;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border: none;
+  --bs-btn-active-bg: var(--blue-green-secondary);
+}
+.sidebar-footer{
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  position: absolute;
+  bottom: 5px;
+}
+.sidebar-footer button{
+  background-color: var(--blue-green-secondary);
+  text-align: center;
+  margin: 0 1rem;
+}
+.sidebar-footer span {
+  padding: 0 1rem ;
+  color: #fff;
+}
+
+.toggle-btn{
+  height: 3.2rem;
+  width: 2rem;
+  margin-top: .2rem;
+  border-radius: 0 .4rem .4rem 0;
+  background-color: var(--blue-green-secondary);
+  color: #fff;
+  position: relative;
+  z-index: 401;
+  border: 2px solid var(--blue-green-secondary);
+}
+.sidebar-open .toggle-btn{
+  right: -200px;
+}
+.sidebar-closed .toggle-btn{
+  right: -60px;
+}
+
+.sidebar-content-open{
+  left: 202px;
+  top: 9.4rem;
+}
+.sidebar-content-close{
+  left: 62px;
+  top: 9.4rem;
+}
+.sidebar-content{
+  z-index: 1000;
+  position: absolute;
+}
+
+
+.d-none {
+  display: none;
+}
+.d-block {
+  display: block;
+}
+
+/* Clase que elimina fondo blanco del contenedor solo para el módulo de análisis */
+.analysis-wrapper {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+}

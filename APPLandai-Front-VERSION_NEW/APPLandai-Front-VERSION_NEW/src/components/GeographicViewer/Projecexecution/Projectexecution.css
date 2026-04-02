@@ -1,0 +1,18 @@
+/* Contenedor principal del componente */
+.project-execution-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Contenido principal: Sidebar + Mapa */
+  .project-content {
+    flex: 1;
+    display: flex;
+  }
+  
+  /* Contenedor del mapa */
+  .map-container {
+    flex: 1;
+  }
+  

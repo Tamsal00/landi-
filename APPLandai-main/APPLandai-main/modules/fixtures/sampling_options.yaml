@@ -1,0 +1,11 @@
+- model : modules.SamplingOptions
+  pk: 1
+  fields:
+    name: Cargar muestras 
+    description: Cargar muestras de datos desde un archivo.
+
+- model : modules.SamplingOptions
+  pk: 2
+  fields:
+    name: Crear muestras
+    description: Crear muestras de datos de forma aleatoria.

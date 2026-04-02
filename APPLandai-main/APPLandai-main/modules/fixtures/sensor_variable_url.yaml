@@ -1,0 +1,169 @@
+- model: modules.additionalvariabletile
+  pk: 1
+  fields:
+    sensor_id: 1
+    additional_variable_tile: B2
+
+- model : modules.additionalvariabletile
+  pk: 2
+  fields:
+    sensor_id: 1
+    additional_variable_tile: B3
+
+- model: modules.additionalvariabletile
+  pk: 3
+  fields:
+    sensor_id: 1
+    additional_variable_tile: B4
+
+- model: modules.additionalvariabletile
+  pk: 4
+  fields:
+    sensor_id: 1
+    additional_variable_tile: B5
+
+- model: modules.additionalvariabletile
+  pk: 5
+  fields:
+    sensor_id: 1
+    additional_variable_tile: B6
+
+- model: modules.additionalvariabletile
+  pk: 6
+  fields:
+    sensor_id: 1
+    additional_variable_tile: B7
+
+- model: modules.additionalvariabletile
+  pk: 7
+  fields:
+    sensor_id: 2
+    additional_variable_tile: VV
+
+- model: modules.additionalvariabletile
+  pk: 8
+  fields:
+    sensor_id: 2
+    additional_variable_tile: VH
+
+- model: modules.additionalvariabletile
+  pk: 9
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B2
+
+- model: modules.additionalvariabletile
+  pk: 10
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B3
+
+- model: modules.additionalvariabletile 
+  pk: 11
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B4
+
+- model: modules.additionalvariabletile
+  pk: 12
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B5
+
+- model: modules.additionalvariabletile
+  pk: 13
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B6
+
+- model: modules.additionalvariabletile
+  pk: 14
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B7
+
+- model: modules.additionalvariabletile
+  pk: 15
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B8
+
+- model: modules.additionalvariabletile
+  pk: 16
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B8A
+
+- model: modules.additionalvariabletile
+  pk: 17
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B11
+
+- model: modules.additionalvariabletile
+  pk: 18
+  fields:
+    sensor_id: 3
+    additional_variable_tile: B12
+
+- model: modules.additionalvariabletile
+  pk: 19
+  fields:
+    sensor_id: 4
+    additional_variable_tile: B2
+
+- model: modules.additionalvariabletile
+  pk: 20
+  fields:
+    sensor_id: 4
+    additional_variable_tile: B3
+
+- model: modules.additionalvariabletile
+  pk: 21
+  fields:
+    sensor_id: 4
+    additional_variable_tile: B4
+
+- model: modules.additionalvariabletile
+  pk: 22
+  fields:
+    sensor_id: 4
+    additional_variable_tile: B5
+
+- model: modules.additionalvariabletile
+  pk: 23
+  fields:
+    sensor_id: 5
+    additional_variable_tile: B2
+
+- model: modules.additionalvariabletile
+  pk: 24
+  fields:
+    sensor_id: 5
+    additional_variable_tile: B3
+
+- model: modules.additionalvariabletile
+  pk: 25
+  fields:
+    sensor_id: 5
+    additional_variable_tile: B4
+
+- model: modules.additionalvariabletile
+  pk: 26
+  fields:
+    sensor_id: 5
+    additional_variable_tile: B8
+  
+- model: modules.additionalvariabletile
+  pk: 27
+  fields:
+    sensor_id: 5
+    additional_variable_tile: B11
+
+- model: modules.additionalvariabletile 
+  pk: 28
+  fields:
+    sensor_id: 5
+    additional_variable_tile: B12
+
+

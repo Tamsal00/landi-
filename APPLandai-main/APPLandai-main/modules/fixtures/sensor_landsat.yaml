@@ -1,0 +1,313 @@
+
+- model: modules.AditionalVariable
+  pk: 1
+  fields:
+    name: "BAI"
+    description: "Índice de Área de Quema."
+
+- model: modules.AditionalVariable
+  pk: 2
+  fields:
+    name: "EVI"
+    description: "Índice de Vegetación Mejorado."
+
+- model: modules.AditionalVariable
+  pk: 3
+  fields:
+    name: "GCVI"
+    description: "Índice verde de vegetación clorofílica."
+
+- model: modules.AditionalVariable
+  pk: 4
+  fields:
+    name: "GLI"
+    description: "Índice de hoja verde."
+
+- model: modules.AditionalVariable
+  pk: 5
+  fields:
+    name: "GNDVI"
+    description: "Índice de vegetación de diferencia normalizada verde."
+
+- model: modules.AditionalVariable
+  pk: 6
+  fields:
+    name: "LAI"
+    description: "Índice de Área de Hojas."
+
+- model: modules.AditionalVariable
+  pk: 7
+  fields:
+    name: "MMRI"
+    description: "Índice de reconocimiento modular de manglares."
+
+- model: modules.AditionalVariable
+  pk: 8
+  fields:
+    name: "MNDWI"
+    description: "Índice de diferencia de agua normalizado modificado."
+
+- model: modules.AditionalVariable
+  pk: 9
+  fields:
+    name: "NBR"
+    description: "Tasa de Quema Normalizado."
+
+- model: modules.AditionalVariable
+  pk: 10
+  fields:
+    name: "NDBI"
+    description: "Índice de construcciones de diferencia normalizada."
+
+- model: modules.AditionalVariable
+  pk: 11
+  fields:
+    name: "NDGB"
+    description: "Índice verde-azul de diferencia normalizada."
+
+- model: modules.AditionalVariable
+  pk: 12
+  fields:
+    name: "NDGI"
+    description: "Índice de verdor diferencial normalizado."
+
+- model: modules.AditionalVariable
+  pk: 13
+  fields:
+    name: "NDMI"
+    description: "Índice de humedad de diferencia normalizada."
+
+- model: modules.AditionalVariable
+  pk: 14
+  fields:
+    name: "NDMIR"
+    description: "Índice de humedad de diferencia normalizada red-edge."
+
+- model: modules.AditionalVariable
+  pk: 15
+  fields:
+    name: "NDRB"
+    description: "Índice rojo-azul de diferencia normalizada."
+
+- model: modules.AditionalVariable
+  pk: 16
+  fields:
+    name: "NDSI"
+    description: "Índice de Nieve de Diferencia Normalizada."
+
+- model: modules.AditionalVariable
+  pk: 17
+  fields:
+    name: "NDVI"
+    description: "Índice de vegetación de diferencia normalizada."
+
+- model: modules.AditionalVariable
+  pk: 18
+  fields:
+    name: "NDWI"
+    description: "Índice de agua de diferencia normalizada."
+
+- model: modules.AditionalVariable
+  pk: 19
+  fields:
+    name: "NLI"
+    description: "Índice de vegetación no lineal."
+
+- model: modules.AditionalVariable
+  pk: 20
+  fields:
+    name: "PRI"
+    description: "Índice de reflectancia fotoquímica."
+
+- model: modules.AditionalVariable
+  pk: 21
+  fields:
+    name: "SATVI"
+    description: "Índice de vegetación Total ajustada al suelo."
+
+- model: modules.AditionalVariable
+  pk: 22
+  fields:
+    name: "SAVI"
+    description: "Índice de vegetación ajustada al suelo."
+
+- model: modules.AditionalVariable
+  pk: 23
+  fields:
+    name: "Tasseled CAP-Brillo"
+    description: "Índice Tasseled Cap - Brillo."
+
+- model: modules.AditionalVariable
+  pk: 24
+  fields:
+    name: "Tasseled CAP-Humedad"
+    description: "Índice Tasseled Cap - Humedad."
+
+- model: modules.AditionalVariable
+  pk: 25
+  fields:
+    name: "Tasseled CAP-Verdor"
+    description: "Índice Tasseled Cap - Verdor."
+
+- model: modules.AditionalVariable
+  pk: 26
+  fields:
+    name: "Textura_NIR_Contraste"
+    description: "Contraste de la textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 27
+  fields:
+    name: "Textura_NIR_Correlacion"
+    description: "Correlación de la textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 28
+  fields:
+    name: "Textura_NIR_Diferencia_Entropia"
+    description: "Entropía de diferencia de textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 29
+  fields:
+    name: "Textura_NIR_Diferencia_Varianza"
+    description: "Varianza de diferencia de textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 30
+  fields:
+    name: "Textura_NIR_Disimilaridad"
+    description: "Diferencia de textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 31
+  fields:
+    name: "Textura_NIR_Entropia"
+    description: "Entropía de la textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 32
+  fields:
+    name: "Textura_NIR_Segundo Momento Angular"
+    description: "Segundo momento angular de la textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 33
+  fields:
+    name: "Textura_NIR_Suma_Entropia"
+    description: "Suma de entropía de textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 34
+  fields:
+    name: "Textura_NIR_Suma_Promedio"
+    description: "Promedio de la suma de textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 35
+  fields:
+    name: "Textura_NIR_Suma_Varianza"
+    description: "Varianza de la suma de textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 36
+  fields:
+    name: "Textura_NIR_Varianza"
+    description: "Varianza de la textura en la banda NIR."
+
+- model: modules.AditionalVariable
+  pk: 37
+  fields:
+    name: "Diferencia VV-VH"
+    description: "Diferencia entre las polarizaciones VV y VH."
+
+- model: modules.AditionalVariable
+  pk: 38
+  fields:
+    name: "Tasa de Polarización HH/VV"
+    description: "Tasa de polarización entre las bandas HH y VV."
+
+- model: modules.AditionalVariable
+  pk: 39
+  fields:
+    name: "RVI"
+    description: "Índice de Vegetación Radar."
+
+- model: modules.AditionalVariable
+  pk: 40
+  fields:
+    name: "Tasa de Despolarización HV/HH"
+    description: "Tasa de despolarización entre las bandas HV y HH."
+
+- model: modules.AditionalVariable
+  pk: 41
+  fields:
+    name: "Tasa de Despolarización VH/VV"
+    description: "Tasa de despolarización entre las bandas VH y VV."
+
+- model: modules.AditionalVariable
+  pk: 42
+  fields:
+    name: "Índice de Volumen de Esparcimiento (VV/VH)"
+    description: "Índice del volumen de esparcimiento entre VV y VH."
+
+- model: modules.AditionalVariable
+  pk: 43
+  fields:
+    name: "Índice de Despolarización (HV/VV + HH)"
+    description: "Índice de despolarización considerando HV, VV y HH."
+
+- model: modules.AditionalVariable
+  pk: 44
+  fields:
+    name: "HH"
+    description: "Componente de polarización horizontal-horizontal."
+
+- model: modules.AditionalVariable
+  pk: 45
+  fields:
+    name: "HV"
+    description: "Componente de polarización horizontal-vertical."
+
+- model: modules.AditionalVariable
+  pk: 46
+  fields:
+    name: "VV"
+    description: "Componente de polarización vertical-vertical."
+
+- model: modules.AditionalVariable
+  pk: 47
+  fields:
+    name: "VH"
+    description: "Componente de polarización vertical-horizontal."
+
+- model: modules.AditionalVariable
+  pk: 48
+  fields:
+    name: "NDDI"
+    description: "Índice de sequía diferencial normalizado."
+
+- model: modules.AditionalVariable
+  pk: 49
+  fields:
+    name: "AVI"
+    description: "Índice de vegetación avanzado."
+
+- model: modules.AditionalVariable
+  pk: 50
+  fields:
+    name: "BSI"
+    description: "Índice de suelo desnudo."
+
+- model: modules.AditionalVariable
+  pk: 51
+  fields:
+    name: "Índice de Sombra (SI)"
+    description: "Índice de sombreado."
+
+- model: modules.AditionalVariable
+  pk: 52
+  fields:
+    name: "ARVI"
+    description: "Índice de vegetación atmosféricamente resistente."
+

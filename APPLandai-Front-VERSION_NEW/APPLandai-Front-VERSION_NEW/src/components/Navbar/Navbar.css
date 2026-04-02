@@ -1,0 +1,108 @@
+:root {
+  --blue-main: #087e99;
+  --gray-main: #424e58;
+  --blue-green-secondary: #358189;
+  --gray-secondary: #bdc5cb;
+}
+
+.navbar {
+  background-color: var(--blue-main) !important;
+  background-image: url('../../assets/background/BANNER-2-SIN-LOGO.png');
+  padding: 0.5rem 1rem;
+}
+
+.container {
+  max-width: 100% !important;
+}
+.Icon-svg{
+  fill: #fff;
+  height: 70px;
+}
+.navbar-logo {
+  width: 50px; /* Ajusta el tamaño según sea necesario */
+  height: auto;
+  border-radius: 5px; /* Redondear las esquinas si se desea */
+}
+
+.navbar-brand {
+  color: #ffffff !important;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.settings-container {
+  position: relative;
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn-icon.sub-icon{
+  color: #585858;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+
+}
+
+.btn-icon:hover {
+  color: #bdc5cb;
+}
+
+/* Menú desplegable */
+.settings-dropdown {
+  position: absolute;
+  top: 4.9rem;
+  right: .4rem;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 169.0px;
+  z-index: 1000;
+  padding: 0.5rem 1rem;
+}
+
+.menu-header {
+  font-size: 1rem;
+  font-weight: bold;
+  color: --gray-main;
+  margin-bottom: 0.5rem;
+}
+
+.dropdown-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-item {
+  padding: 0.5rem;
+  cursor: pointer;
+  color: --gray-main;
+  background: none;
+  border: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.dropdown-item:hover {
+  background-color: var(--blue-green-secondary);
+  color: #ffffff;
+}
+
+.dropdown-item.active {
+  font-weight: bold;
+  background-color: var(--blue-green-secondary);
+  color: #ffffff;
+}
+
+.avatar img{
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+  border-radius: .3rem;
+}

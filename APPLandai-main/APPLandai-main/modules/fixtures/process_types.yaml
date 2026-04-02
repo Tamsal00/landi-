@@ -1,0 +1,11 @@
+- model : modules.ProcessType
+  pk: 1
+  fields:
+    name: Clasificación-Segmentación
+    description: Proceso utilizado para clasificar y segmentar imágenes u otros datos en categorías específicas.
+
+- model : modules.ProcessType
+  pk: 2
+  fields:
+    name: Detección de Objetos
+    description: Proceso empleado para pkentificar y localizar objetos dentro de imágenes o vpkeos.

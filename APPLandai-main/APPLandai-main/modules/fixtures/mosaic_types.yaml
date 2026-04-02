@@ -1,0 +1,29 @@
+- model: modules.MosaicType
+  pk: 1
+  fields:
+    name: "Mediana"
+    description: "Mosaico calculado como mediana."
+
+- model: modules.MosaicType
+  pk: 2
+  fields:
+    name: "Moda"
+    description: "Mosaico calculado como moda."
+
+- model: modules.MosaicType
+  pk: 3
+  fields:
+    name: "Porc-Nubes"
+    description: "Porcentaje de nubes."
+
+- model: modules.MosaicType
+  pk: 4
+  fields:
+    name: "Prob-Nubes"
+    description: "Probabilidad de nubes."
+
+- model: modules.MosaicType
+  pk: 5
+  fields:
+    name: "Min-Nubes"
+    description: "Valor mínimo de nubes."

@@ -1,0 +1,162 @@
+.map-wrapper {
+  display: flex;
+  /* Flexbox para colocar Sidebar y Mapa en línea */
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Contenedor del mapa */
+.map-container {
+  flex-grow: 1;
+  /* El mapa ocupa el resto del espacio */
+  position: relative;
+  background-color: rgb(241, 241, 241);
+}
+
+/* Área del mapa */
+.map-area {
+  height: 100%;
+  width: 100%;
+}
+
+/* Botón de alternar capa GEE */
+.toggle-gee-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-gee-btn:hover {
+  background: #0056b3;
+}
+
+
+/**/
+
+.leaflet-custom-control {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+  transform: scale(.8);
+}
+
+.grid-container {
+  display: flex;
+  flex-direction: column;
+  /* Espaciado entre filas */
+  gap: 0px;
+}
+
+.grid-row {
+  display: grid;
+  /* Tres columnas alineadas */
+  grid-template-columns: .2fr .6fr .5fr .2fr;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+.grid-label {
+  font-size: .8rem;
+  font-weight: bold;
+  text-align: left;
+}
+
+.grid-range {
+  width: 100%;
+}
+
+.grid-button {
+  background: #fff;
+  color: white;
+  border: none;
+  padding: 5px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.grid-button:hover {
+  background: darkred;
+}
+
+.leaflet-custom-control.leaflet-control {
+  right: -1.4rem;
+  margin-top: -.5rem;
+}
+
+.leaflet-custom-contro.leaflet-control {
+  pointer-events: none;
+}
+
+.grid-container {
+  pointer-events: all;
+}
+
+.loading {
+  position: absolute;
+  z-index: 1000;
+  background: #26262647;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.toggle-control-btn {
+  background-color: #fff;
+  border: none; 
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*Loading*/
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin2 {
+  0% {
+    stroke-dasharray: 1, 800;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 400, 400;
+    stroke-dashoffset: -200px;
+  }
+  100% {
+    stroke-dasharray: 800, 1;
+    stroke-dashoffset: -800px;
+  }
+}
+
+.spin2 {
+  transform-origin: center;
+  animation: spin2 3s ease-in-out infinite,
+    spin 3s linear infinite;
+  animation-direction: alternate;
+}

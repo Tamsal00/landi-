@@ -1,0 +1,6 @@
+
+- model: modules.AditionalVariable
+  pk: 53
+  fields:
+    name: "MCARI"
+    description: "Índice Modificado de Absorción de Clorofila."

@@ -1,0 +1,113 @@
+:root {
+  --blue-main: #087e99;
+  --gray-main: #424e58;
+  --blue-green-secondary: #358189;
+  --gray-secondary: #bdc5cb;
+  --red-danger: #e63946;
+  --white-background: rgba(255, 255, 255, 0.9);
+}
+
+.new-project {
+  /*background-image: linear-gradient(
+      to left,
+      rgba(53, 129, 137, 0.5) 5%,
+      rgba(0, 0, 0, 0)
+    ),
+    url("../Images/Background.jpeg");*/
+  background: linear-gradient(150deg,#07202c,#087e99);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-right: 50px;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.new-project-box {
+  background-color: #eef5f7dd;
+  border-radius: 15px;
+  max-width: 100%;
+  padding: 2rem;
+  margin-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+}
+
+.new-project h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--gray-main);
+  font-size: 1.8rem;
+}
+
+.new-project label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: var(--gray-main);
+}
+
+.new-project input[type="text"],
+.new-project textarea,
+.new-project select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: .8rem;
+  transition: border-color 0.3s ease;
+  border: 1px solid var(--gray-secondary);
+  border-radius: 10px;
+}
+textarea{
+  font-size: .5rem;
+}
+
+.new-project input:focus,
+.new-project textarea:focus,
+.new-project select:focus {
+  border-color: var(--blue-green-secondary);
+  outline: none;
+}
+
+.new-project .buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.new-project button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.new-project button[type="button"] {
+  background-color: var(--gray-secondary);
+}
+
+.new-project button[type="button"]:hover {
+  background-color: var(--blue-green-secondary);
+}
+
+.new-project button[type="submit"] {
+  background-color: var(--blue-main);
+}
+
+.new-project button[type="submit"]:hover {
+  background-color: var(--blue-green-secondary);
+}
+
+.error-message {
+  color: var(--red-danger);
+  font-size: 0.9rem;
+  margin-top: 10px;
+  text-align: center;
+  font-weight: bold;
+}

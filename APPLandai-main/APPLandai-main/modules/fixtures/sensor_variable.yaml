@@ -1,0 +1,1207 @@
+# Registro original pk: 1, sensor_id: [1,3,5], additional_variable_id: 1
+- model: modules.SensorVariable
+  pk: 1
+  fields:
+    sensor_id: 1
+    additional_variable_id: 1
+- model: modules.SensorVariable
+  pk: 2
+  fields:
+    sensor_id: 3
+    additional_variable_id: 1
+- model: modules.SensorVariable
+  pk: 3
+  fields:
+    sensor_id: 5
+    additional_variable_id: 1
+
+# Registro original pk: 2, sensor_id: [1,3,4,5], additional_variable_id: 2
+- model: modules.SensorVariable
+  pk: 4
+  fields:
+    sensor_id: 1
+    additional_variable_id: 2
+- model: modules.SensorVariable
+  pk: 5
+  fields:
+    sensor_id: 3
+    additional_variable_id: 2
+- model: modules.SensorVariable
+  pk: 6
+  fields:
+    sensor_id: 4
+    additional_variable_id: 2
+- model: modules.SensorVariable
+  pk: 7
+  fields:
+    sensor_id: 5
+    additional_variable_id: 2
+
+# Registro original pk: 3, sensor_id: [1,3,4,5], additional_variable_id: 3
+- model: modules.SensorVariable
+  pk: 8
+  fields:
+    sensor_id: 1
+    additional_variable_id: 3
+- model: modules.SensorVariable
+  pk: 9
+  fields:
+    sensor_id: 3
+    additional_variable_id: 3
+- model: modules.SensorVariable
+  pk: 10
+  fields:
+    sensor_id: 4
+    additional_variable_id: 3
+- model: modules.SensorVariable
+  pk: 11
+  fields:
+    sensor_id: 5
+    additional_variable_id: 3
+
+# Registro original pk: 4, sensor_id: [1,3,4,5], additional_variable_id: 4
+- model: modules.SensorVariable
+  pk: 12
+  fields:
+    sensor_id: 1
+    additional_variable_id: 4
+- model: modules.SensorVariable
+  pk: 13
+  fields:
+    sensor_id: 3
+    additional_variable_id: 4
+- model: modules.SensorVariable
+  pk: 14
+  fields:
+    sensor_id: 4
+    additional_variable_id: 4
+- model: modules.SensorVariable
+  pk: 15
+  fields:
+    sensor_id: 5
+    additional_variable_id: 4
+
+# Registro original pk: 5, sensor_id: [1,3,5], additional_variable_id: 5
+- model: modules.SensorVariable
+  pk: 16
+  fields:
+    sensor_id: 1
+    additional_variable_id: 5
+- model: modules.SensorVariable
+  pk: 17
+  fields:
+    sensor_id: 3
+    additional_variable_id: 5
+- model: modules.SensorVariable
+  pk: 18
+  fields:
+    sensor_id: 5
+    additional_variable_id: 5
+
+# Registro original pk: 6, sensor_id: [1,3,4,5], additional_variable_id: 6
+- model: modules.SensorVariable
+  pk: 19
+  fields:
+    sensor_id: 1
+    additional_variable_id: 6
+- model: modules.SensorVariable
+  pk: 20
+  fields:
+    sensor_id: 3
+    additional_variable_id: 6
+- model: modules.SensorVariable
+  pk: 21
+  fields:
+    sensor_id: 4
+    additional_variable_id: 6
+- model: modules.SensorVariable
+  pk: 22
+  fields:
+    sensor_id: 5
+    additional_variable_id: 6
+
+# Registro original pk: 7, sensor_id: [1,3,5], additional_variable_id: 7
+- model: modules.SensorVariable
+  pk: 23
+  fields:
+    sensor_id: 1
+    additional_variable_id: 7
+- model: modules.SensorVariable
+  pk: 24
+  fields:
+    sensor_id: 3
+    additional_variable_id: 7
+- model: modules.SensorVariable
+  pk: 25
+  fields:
+    sensor_id: 5
+    additional_variable_id: 7
+
+# Registro original pk: 8, sensor_id: [1,3,5], additional_variable_id: 8
+- model: modules.SensorVariable
+  pk: 26
+  fields:
+    sensor_id: 1
+    additional_variable_id: 8
+- model: modules.SensorVariable
+  pk: 27
+  fields:
+    sensor_id: 3
+    additional_variable_id: 8
+- model: modules.SensorVariable
+  pk: 28
+  fields:
+    sensor_id: 5
+    additional_variable_id: 8
+
+# Registro original pk: 9, sensor_id: [1,3,5], additional_variable_id: 9
+- model: modules.SensorVariable
+  pk: 29
+  fields:
+    sensor_id: 1
+    additional_variable_id: 9
+- model: modules.SensorVariable
+  pk: 30
+  fields:
+    sensor_id: 3
+    additional_variable_id: 9
+- model: modules.SensorVariable
+  pk: 31
+  fields:
+    sensor_id: 5
+    additional_variable_id: 9
+
+# Registro original pk: 10, sensor_id: [1,3,5], additional_variable_id: 10
+- model: modules.SensorVariable
+  pk: 32
+  fields:
+    sensor_id: 1
+    additional_variable_id: 10
+- model: modules.SensorVariable
+  pk: 33
+  fields:
+    sensor_id: 3
+    additional_variable_id: 10
+- model: modules.SensorVariable
+  pk: 34
+  fields:
+    sensor_id: 5
+    additional_variable_id: 10
+
+# Registro original pk: 11, sensor_id: [1,3,4,5], additional_variable_id: 11
+- model: modules.SensorVariable
+  pk: 35
+  fields:
+    sensor_id: 1
+    additional_variable_id: 11
+- model: modules.SensorVariable
+  pk: 36
+  fields:
+    sensor_id: 3
+    additional_variable_id: 11
+- model: modules.SensorVariable
+  pk: 37
+  fields:
+    sensor_id: 4
+    additional_variable_id: 11
+- model: modules.SensorVariable
+  pk: 38
+  fields:
+    sensor_id: 5
+    additional_variable_id: 11
+
+# Registro original pk: 12, sensor_id: [1,3,4,5], additional_variable_id: 12
+- model: modules.SensorVariable
+  pk: 39
+  fields:
+    sensor_id: 1
+    additional_variable_id: 12
+- model: modules.SensorVariable
+  pk: 40
+  fields:
+    sensor_id: 3
+    additional_variable_id: 12
+- model: modules.SensorVariable
+  pk: 41
+  fields:
+    sensor_id: 4
+    additional_variable_id: 12
+- model: modules.SensorVariable
+  pk: 42
+  fields:
+    sensor_id: 5
+    additional_variable_id: 12
+
+# Registro original pk: 13, sensor_id: [1,3,5], additional_variable_id: 13
+- model: modules.SensorVariable
+  pk: 43
+  fields:
+    sensor_id: 1
+    additional_variable_id: 13
+- model: modules.SensorVariable
+  pk: 44
+  fields:
+    sensor_id: 3
+    additional_variable_id: 13
+- model: modules.SensorVariable
+  pk: 45
+  fields:
+    sensor_id: 5
+    additional_variable_id: 13
+
+# Registro original pk: 14, sensor_id: [1,3,5], additional_variable_id: 14
+- model: modules.SensorVariable
+  pk: 46
+  fields:
+    sensor_id: 1
+    additional_variable_id: 14
+- model: modules.SensorVariable
+  pk: 47
+  fields:
+    sensor_id: 3
+    additional_variable_id: 14
+- model: modules.SensorVariable
+  pk: 48
+  fields:
+    sensor_id: 5
+    additional_variable_id: 14
+
+# Registro original pk: 15, sensor_id: [1,3,4,5], additional_variable_id: 15
+- model: modules.SensorVariable
+  pk: 49
+  fields:
+    sensor_id: 1
+    additional_variable_id: 15
+- model: modules.SensorVariable
+  pk: 50
+  fields:
+    sensor_id: 3
+    additional_variable_id: 15
+- model: modules.SensorVariable
+  pk: 51
+  fields:
+    sensor_id: 4
+    additional_variable_id: 15
+- model: modules.SensorVariable
+  pk: 52
+  fields:
+    sensor_id: 5
+    additional_variable_id: 15
+
+# Registro original pk: 16, sensor_id: [1,3,5], additional_variable_id: 16
+- model: modules.SensorVariable
+  pk: 53
+  fields:
+    sensor_id: 1
+    additional_variable_id: 16
+- model: modules.SensorVariable
+  pk: 54
+  fields:
+    sensor_id: 3
+    additional_variable_id: 16
+- model: modules.SensorVariable
+  pk: 55
+  fields:
+    sensor_id: 5
+    additional_variable_id: 16
+
+# Registro original pk: 17, sensor_id: [1,3,4,5], additional_variable_id: 17
+- model: modules.SensorVariable
+  pk: 56
+  fields:
+    sensor_id: 1
+    additional_variable_id: 17
+- model: modules.SensorVariable
+  pk: 57
+  fields:
+    sensor_id: 3
+    additional_variable_id: 17
+- model: modules.SensorVariable
+  pk: 58
+  fields:
+    sensor_id: 4
+    additional_variable_id: 17
+- model: modules.SensorVariable
+  pk: 59
+  fields:
+    sensor_id: 5
+    additional_variable_id: 17
+
+# Registro original pk: 18, sensor_id: [1,3,4,5], additional_variable_id: 18
+- model: modules.SensorVariable
+  pk: 60
+  fields:
+    sensor_id: 1
+    additional_variable_id: 18
+- model: modules.SensorVariable
+  pk: 61
+  fields:
+    sensor_id: 3
+    additional_variable_id: 18
+- model: modules.SensorVariable
+  pk: 62
+  fields:
+    sensor_id: 4
+    additional_variable_id: 18
+- model: modules.SensorVariable
+  pk: 63
+  fields:
+    sensor_id: 5
+    additional_variable_id: 18
+
+# Registro original pk: 19, sensor_id: [1,3,4,5], additional_variable_id: 19
+- model: modules.SensorVariable
+  pk: 64
+  fields:
+    sensor_id: 1
+    additional_variable_id: 19
+- model: modules.SensorVariable
+  pk: 65
+  fields:
+    sensor_id: 3
+    additional_variable_id: 19
+- model: modules.SensorVariable
+  pk: 66
+  fields:
+    sensor_id: 4
+    additional_variable_id: 19
+- model: modules.SensorVariable
+  pk: 67
+  fields:
+    sensor_id: 5
+    additional_variable_id: 19
+
+# Registro original pk: 20, sensor_id: [1,3,4,5], additional_variable_id: 20
+- model: modules.SensorVariable
+  pk: 68
+  fields:
+    sensor_id: 1
+    additional_variable_id: 20
+- model: modules.SensorVariable
+  pk: 69
+  fields:
+    sensor_id: 3
+    additional_variable_id: 20
+- model: modules.SensorVariable
+  pk: 70
+  fields:
+    sensor_id: 4
+    additional_variable_id: 20
+- model: modules.SensorVariable
+  pk: 71
+  fields:
+    sensor_id: 5
+    additional_variable_id: 20
+
+# Registro original pk: 21, sensor_id: [1,3,5], additional_variable_id: 21
+- model: modules.SensorVariable
+  pk: 72
+  fields:
+    sensor_id: 1
+    additional_variable_id: 21
+- model: modules.SensorVariable
+  pk: 73
+  fields:
+    sensor_id: 3
+    additional_variable_id: 21
+- model: modules.SensorVariable
+  pk: 74
+  fields:
+    sensor_id: 5
+    additional_variable_id: 21
+
+# Registro original pk: 22, sensor_id: [1,3,4,5], additional_variable_id: 22
+- model: modules.SensorVariable
+  pk: 75
+  fields:
+    sensor_id: 1
+    additional_variable_id: 22
+- model: modules.SensorVariable
+  pk: 76
+  fields:
+    sensor_id: 3
+    additional_variable_id: 22
+- model: modules.SensorVariable
+  pk: 77
+  fields:
+    sensor_id: 4
+    additional_variable_id: 22
+- model: modules.SensorVariable
+  pk: 78
+  fields:
+    sensor_id: 5
+    additional_variable_id: 22
+
+# Registro original pk: 23, sensor_id: [1,3,4,5], additional_variable_id: 23
+- model: modules.SensorVariable
+  pk: 79
+  fields:
+    sensor_id: 1
+    additional_variable_id: 23
+- model: modules.SensorVariable
+  pk: 80
+  fields:
+    sensor_id: 3
+    additional_variable_id: 23
+- model: modules.SensorVariable
+  pk: 81
+  fields:
+    sensor_id: 4
+    additional_variable_id: 23
+- model: modules.SensorVariable
+  pk: 82
+  fields:
+    sensor_id: 5
+    additional_variable_id: 23
+
+# Registro original pk: 24, sensor_id: [1,3,4,5], additional_variable_id: 24
+- model: modules.SensorVariable
+  pk: 83
+  fields:
+    sensor_id: 1
+    additional_variable_id: 24
+- model: modules.SensorVariable
+  pk: 84
+  fields:
+    sensor_id: 3
+    additional_variable_id: 24
+- model: modules.SensorVariable
+  pk: 85
+  fields:
+    sensor_id: 4
+    additional_variable_id: 24
+- model: modules.SensorVariable
+  pk: 86
+  fields:
+    sensor_id: 5
+    additional_variable_id: 24
+
+# Registro original pk: 25, sensor_id: [1,3,4,5], additional_variable_id: 25
+- model: modules.SensorVariable
+  pk: 87
+  fields:
+    sensor_id: 1
+    additional_variable_id: 25
+- model: modules.SensorVariable
+  pk: 88
+  fields:
+    sensor_id: 3
+    additional_variable_id: 25
+- model: modules.SensorVariable
+  pk: 89
+  fields:
+    sensor_id: 4
+    additional_variable_id: 25
+- model: modules.SensorVariable
+  pk: 90
+  fields:
+    sensor_id: 5
+    additional_variable_id: 25
+
+# Registro original pk: 26, sensor_id: [1,3,4,5], additional_variable_id: 26
+- model: modules.SensorVariable
+  pk: 91
+  fields:
+    sensor_id: 1
+    additional_variable_id: 26
+- model: modules.SensorVariable
+  pk: 92
+  fields:
+    sensor_id: 3
+    additional_variable_id: 26
+- model: modules.SensorVariable
+  pk: 93
+  fields:
+    sensor_id: 4
+    additional_variable_id: 26
+- model: modules.SensorVariable
+  pk: 94
+  fields:
+    sensor_id: 5
+    additional_variable_id: 26
+
+# Registro original pk: 27, sensor_id: [1,3,4,5], additional_variable_id: 27
+- model: modules.SensorVariable
+  pk: 95
+  fields:
+    sensor_id: 1
+    additional_variable_id: 27
+- model: modules.SensorVariable
+  pk: 96
+  fields:
+    sensor_id: 3
+    additional_variable_id: 27
+- model: modules.SensorVariable
+  pk: 97
+  fields:
+    sensor_id: 4
+    additional_variable_id: 27
+- model: modules.SensorVariable
+  pk: 98
+  fields:
+    sensor_id: 5
+    additional_variable_id: 27
+
+# Registro original pk: 28, sensor_id: [1,3,4,5], additional_variable_id: 28
+- model: modules.SensorVariable
+  pk: 99
+  fields:
+    sensor_id: 1
+    additional_variable_id: 28
+- model: modules.SensorVariable
+  pk: 100
+  fields:
+    sensor_id: 3
+    additional_variable_id: 28
+- model: modules.SensorVariable
+  pk: 101
+  fields:
+    sensor_id: 4
+    additional_variable_id: 28
+- model: modules.SensorVariable
+  pk: 102
+  fields:
+    sensor_id: 5
+    additional_variable_id: 28
+
+# Registro original pk: 29, sensor_id: [1,3,4,5], additional_variable_id: 29
+- model: modules.SensorVariable
+  pk: 103
+  fields:
+    sensor_id: 1
+    additional_variable_id: 29
+- model: modules.SensorVariable
+  pk: 104
+  fields:
+    sensor_id: 3
+    additional_variable_id: 29
+- model: modules.SensorVariable
+  pk: 105
+  fields:
+    sensor_id: 4
+    additional_variable_id: 29
+- model: modules.SensorVariable
+  pk: 106
+  fields:
+    sensor_id: 5
+    additional_variable_id: 29
+
+# Registro original pk: 30, sensor_id: [1,3,4,5], additional_variable_id: 30
+- model: modules.SensorVariable
+  pk: 107
+  fields:
+    sensor_id: 1
+    additional_variable_id: 30
+- model: modules.SensorVariable
+  pk: 108
+  fields:
+    sensor_id: 3
+    additional_variable_id: 30
+- model: modules.SensorVariable
+  pk: 109
+  fields:
+    sensor_id: 4
+    additional_variable_id: 30
+- model: modules.SensorVariable
+  pk: 110
+  fields:
+    sensor_id: 5
+    additional_variable_id: 30
+
+# Registro original pk: 31, sensor_id: [1,3,4,5], additional_variable_id: 31
+- model: modules.SensorVariable
+  pk: 111
+  fields:
+    sensor_id: 1
+    additional_variable_id: 31
+- model: modules.SensorVariable
+  pk: 112
+  fields:
+    sensor_id: 3
+    additional_variable_id: 31
+- model: modules.SensorVariable
+  pk: 113
+  fields:
+    sensor_id: 4
+    additional_variable_id: 31
+- model: modules.SensorVariable
+  pk: 114
+  fields:
+    sensor_id: 5
+    additional_variable_id: 31
+
+# Registro original pk: 32, sensor_id: [1,3,4,5], additional_variable_id: 32
+- model: modules.SensorVariable
+  pk: 115
+  fields:
+    sensor_id: 1
+    additional_variable_id: 32
+- model: modules.SensorVariable
+  pk: 116
+  fields:
+    sensor_id: 3
+    additional_variable_id: 32
+- model: modules.SensorVariable
+  pk: 117
+  fields:
+    sensor_id: 4
+    additional_variable_id: 32
+- model: modules.SensorVariable
+  pk: 118
+  fields:
+    sensor_id: 5
+    additional_variable_id: 32
+
+# Registro original pk: 33, sensor_id: [1,3,4,5], additional_variable_id: 33
+- model: modules.SensorVariable
+  pk: 119
+  fields:
+    sensor_id: 1
+    additional_variable_id: 33
+- model: modules.SensorVariable
+  pk: 120
+  fields:
+    sensor_id: 3
+    additional_variable_id: 33
+- model: modules.SensorVariable
+  pk: 121
+  fields:
+    sensor_id: 4
+    additional_variable_id: 33
+- model: modules.SensorVariable
+  pk: 122
+  fields:
+    sensor_id: 5
+    additional_variable_id: 33
+
+# Registro original pk: 34, sensor_id: [1,3,4,5], additional_variable_id: 34
+- model: modules.SensorVariable
+  pk: 123
+  fields:
+    sensor_id: 1
+    additional_variable_id: 34
+- model: modules.SensorVariable
+  pk: 124
+  fields:
+    sensor_id: 3
+    additional_variable_id: 34
+- model: modules.SensorVariable
+  pk: 125
+  fields:
+    sensor_id: 4
+    additional_variable_id: 34
+- model: modules.SensorVariable
+  pk: 126
+  fields:
+    sensor_id: 5
+    additional_variable_id: 34
+
+# Registro original pk: 35, sensor_id: [1,3,4,5], additional_variable_id: 35
+- model: modules.SensorVariable
+  pk: 127
+  fields:
+    sensor_id: 1
+    additional_variable_id: 35
+- model: modules.SensorVariable
+  pk: 128
+  fields:
+    sensor_id: 3
+    additional_variable_id: 35
+- model: modules.SensorVariable
+  pk: 129
+  fields:
+    sensor_id: 4
+    additional_variable_id: 35
+- model: modules.SensorVariable
+  pk: 130
+  fields:
+    sensor_id: 5
+    additional_variable_id: 35
+
+# Registro original pk: 36, sensor_id: [1,3,4,5], additional_variable_id: 36
+- model: modules.SensorVariable
+  pk: 131
+  fields:
+    sensor_id: 1
+    additional_variable_id: 36
+- model: modules.SensorVariable
+  pk: 132
+  fields:
+    sensor_id: 3
+    additional_variable_id: 36
+- model: modules.SensorVariable
+  pk: 133
+  fields:
+    sensor_id: 4
+    additional_variable_id: 36
+- model: modules.SensorVariable
+  pk: 134
+  fields:
+    sensor_id: 5
+    additional_variable_id: 36
+
+# Registro original pk: 37, sensor_id: [1,2,3,4,5], additional_variable_id: 37
+- model: modules.SensorVariable
+  pk: 135
+  fields:
+    sensor_id: 1
+    additional_variable_id: 37
+- model: modules.SensorVariable
+  pk: 136
+  fields:
+    sensor_id: 2
+    additional_variable_id: 37
+- model: modules.SensorVariable
+  pk: 137
+  fields:
+    sensor_id: 3
+    additional_variable_id: 37
+- model: modules.SensorVariable
+  pk: 138
+  fields:
+    sensor_id: 4
+    additional_variable_id: 37
+- model: modules.SensorVariable
+  pk: 139
+  fields:
+    sensor_id: 5
+    additional_variable_id: 37
+
+# Registro original pk: 38, sensor_id: [1,2,3,4,5], additional_variable_id: 38
+- model: modules.SensorVariable
+  pk: 140
+  fields:
+    sensor_id: 1
+    additional_variable_id: 38
+- model: modules.SensorVariable
+  pk: 141
+  fields:
+    sensor_id: 2
+    additional_variable_id: 38
+- model: modules.SensorVariable
+  pk: 142
+  fields:
+    sensor_id: 3
+    additional_variable_id: 38
+- model: modules.SensorVariable
+  pk: 143
+  fields:
+    sensor_id: 4
+    additional_variable_id: 38
+- model: modules.SensorVariable
+  pk: 144
+  fields:
+    sensor_id: 5
+    additional_variable_id: 38
+
+# Registro original pk: 39, sensor_id: [1,2,3,4,5], additional_variable_id: 39
+- model: modules.SensorVariable
+  pk: 145
+  fields:
+    sensor_id: 1
+    additional_variable_id: 39
+- model: modules.SensorVariable
+  pk: 146
+  fields:
+    sensor_id: 2
+    additional_variable_id: 39
+- model: modules.SensorVariable
+  pk: 147
+  fields:
+    sensor_id: 3
+    additional_variable_id: 39
+- model: modules.SensorVariable
+  pk: 148
+  fields:
+    sensor_id: 4
+    additional_variable_id: 39
+- model: modules.SensorVariable
+  pk: 149
+  fields:
+    sensor_id: 5
+    additional_variable_id: 39
+
+# Registro original pk: 40, sensor_id: [1,2,3,4,5], additional_variable_id: 40
+- model: modules.SensorVariable
+  pk: 150
+  fields:
+    sensor_id: 1
+    additional_variable_id: 40
+- model: modules.SensorVariable
+  pk: 151
+  fields:
+    sensor_id: 2
+    additional_variable_id: 40
+- model: modules.SensorVariable
+  pk: 152
+  fields:
+    sensor_id: 3
+    additional_variable_id: 40
+- model: modules.SensorVariable
+  pk: 153
+  fields:
+    sensor_id: 4
+    additional_variable_id: 40
+- model: modules.SensorVariable
+  pk: 154
+  fields:
+    sensor_id: 5
+    additional_variable_id: 40
+
+# Registro original pk: 41, sensor_id: [1,2,3,4,5], additional_variable_id: 41
+- model: modules.SensorVariable
+  pk: 155
+  fields:
+    sensor_id: 1
+    additional_variable_id: 41
+- model: modules.SensorVariable
+  pk: 156
+  fields:
+    sensor_id: 2
+    additional_variable_id: 41
+- model: modules.SensorVariable
+  pk: 157
+  fields:
+    sensor_id: 3
+    additional_variable_id: 41
+- model: modules.SensorVariable
+  pk: 158
+  fields:
+    sensor_id: 4
+    additional_variable_id: 41
+- model: modules.SensorVariable
+  pk: 159
+  fields:
+    sensor_id: 5
+    additional_variable_id: 41
+
+# Registro original pk: 42, sensor_id: [1,2,3,4,5], additional_variable_id: 42
+- model: modules.SensorVariable
+  pk: 160
+  fields:
+    sensor_id: 1
+    additional_variable_id: 42
+- model: modules.SensorVariable
+  pk: 161
+  fields:
+    sensor_id: 2
+    additional_variable_id: 42
+- model: modules.SensorVariable
+  pk: 162
+  fields:
+    sensor_id: 3
+    additional_variable_id: 42
+- model: modules.SensorVariable
+  pk: 163
+  fields:
+    sensor_id: 4
+    additional_variable_id: 42
+- model: modules.SensorVariable
+  pk: 164
+  fields:
+    sensor_id: 5
+    additional_variable_id: 42
+
+# Registro original pk: 43, sensor_id: [1,2,3,4,5], additional_variable_id: 43
+- model: modules.SensorVariable
+  pk: 165
+  fields:
+    sensor_id: 1
+    additional_variable_id: 43
+- model: modules.SensorVariable
+  pk: 166
+  fields:
+    sensor_id: 2
+    additional_variable_id: 43
+- model: modules.SensorVariable
+  pk: 167
+  fields:
+    sensor_id: 3
+    additional_variable_id: 43
+- model: modules.SensorVariable
+  pk: 168
+  fields:
+    sensor_id: 4
+    additional_variable_id: 43
+- model: modules.SensorVariable
+  pk: 169
+  fields:
+    sensor_id: 5
+    additional_variable_id: 43
+
+# Registro original pk: 44, sensor_id: [1,3,4,5], additional_variable_id: 44
+- model: modules.SensorVariable
+  pk: 170
+  fields:
+    sensor_id: 1
+    additional_variable_id: 44
+- model: modules.SensorVariable
+  pk: 171
+  fields:
+    sensor_id: 3
+    additional_variable_id: 44
+- model: modules.SensorVariable
+  pk: 172
+  fields:
+    sensor_id: 4
+    additional_variable_id: 44
+- model: modules.SensorVariable
+  pk: 173
+  fields:
+    sensor_id: 5
+    additional_variable_id: 44
+
+# Registro original pk: 45, sensor_id: [1,3,4,5], additional_variable_id: 45
+- model: modules.SensorVariable
+  pk: 174
+  fields:
+    sensor_id: 1
+    additional_variable_id: 45
+- model: modules.SensorVariable
+  pk: 175
+  fields:
+    sensor_id: 3
+    additional_variable_id: 45
+- model: modules.SensorVariable
+  pk: 176
+  fields:
+    sensor_id: 4
+    additional_variable_id: 45
+- model: modules.SensorVariable
+  pk: 177
+  fields:
+    sensor_id: 5
+    additional_variable_id: 45
+
+# Registro original pk: 46, sensor_id: [1,3,4,5], additional_variable_id: 46
+- model: modules.SensorVariable
+  pk: 178
+  fields:
+    sensor_id: 1
+    additional_variable_id: 46
+- model: modules.SensorVariable
+  pk: 179
+  fields:
+    sensor_id: 3
+    additional_variable_id: 46
+- model: modules.SensorVariable
+  pk: 180
+  fields:
+    sensor_id: 4
+    additional_variable_id: 46
+- model: modules.SensorVariable
+  pk: 181
+  fields:
+    sensor_id: 5
+    additional_variable_id: 46
+
+# Registro original pk: 47, sensor_id: [1,3,4,5], additional_variable_id: 47
+- model: modules.SensorVariable
+  pk: 182
+  fields:
+    sensor_id: 1
+    additional_variable_id: 47
+- model: modules.SensorVariable
+  pk: 183
+  fields:
+    sensor_id: 3
+    additional_variable_id: 47
+- model: modules.SensorVariable
+  pk: 184
+  fields:
+    sensor_id: 4
+    additional_variable_id: 47
+- model: modules.SensorVariable
+  pk: 185
+  fields:
+    sensor_id: 5
+    additional_variable_id: 47
+
+# Registro original pk: 48, sensor_id: [1,4], additional_variable_id: 48
+- model: modules.SensorVariable
+  pk: 186
+  fields:
+    sensor_id: 1
+    additional_variable_id: 48
+- model: modules.SensorVariable
+  pk: 187
+  fields:
+    sensor_id: 4
+    additional_variable_id: 48
+
+# Registro original pk: 49, sensor_id: [1,3,4,5], additional_variable_id: 49
+- model: modules.SensorVariable
+  pk: 188
+  fields:
+    sensor_id: 1
+    additional_variable_id: 49
+- model: modules.SensorVariable
+  pk: 189
+  fields:
+    sensor_id: 3
+    additional_variable_id: 49
+- model: modules.SensorVariable
+  pk: 190
+  fields:
+    sensor_id: 4
+    additional_variable_id: 49
+- model: modules.SensorVariable
+  pk: 191
+  fields:
+    sensor_id: 5
+    additional_variable_id: 49
+
+# Registro original pk: 50, sensor_id: [1,3,5], additional_variable_id: 50
+- model: modules.SensorVariable
+  pk: 192
+  fields:
+    sensor_id: 1
+    additional_variable_id: 50
+- model: modules.SensorVariable
+  pk: 193
+  fields:
+    sensor_id: 3
+    additional_variable_id: 50
+- model: modules.SensorVariable
+  pk: 194
+  fields:
+    sensor_id: 5
+    additional_variable_id: 50
+
+# Registro original pk: 51, sensor_id: [1,3,4,5], additional_variable_id: 51
+- model: modules.SensorVariable
+  pk: 195
+  fields:
+    sensor_id: 1
+    additional_variable_id: 51
+- model: modules.SensorVariable
+  pk: 196
+  fields:
+    sensor_id: 3
+    additional_variable_id: 51
+- model: modules.SensorVariable
+  pk: 197
+  fields:
+    sensor_id: 4
+    additional_variable_id: 51
+- model: modules.SensorVariable
+  pk: 198
+  fields:
+    sensor_id: 5
+    additional_variable_id: 51
+
+# Registro original pk: 52, sensor_id: [1,3,4,5], additional_variable_id: 52
+- model: modules.SensorVariable
+  pk: 199
+  fields:
+    sensor_id: 1
+    additional_variable_id: 52
+- model: modules.SensorVariable
+  pk: 200
+  fields:
+    sensor_id: 3
+    additional_variable_id: 52
+- model: modules.SensorVariable
+  pk: 201
+  fields:
+    sensor_id: 4
+    additional_variable_id: 52
+- model: modules.SensorVariable
+  pk: 202
+  fields:
+    sensor_id: 5
+    additional_variable_id: 52
+
+# Registro original pk: 53, sensor_id: [3,5], additional_variable_id: 53
+- model: modules.SensorVariable
+  pk: 203
+  fields:
+    sensor_id: 3
+    additional_variable_id: 53
+- model: modules.SensorVariable
+  pk: 204
+  fields:
+    sensor_id: 5
+    additional_variable_id: 53
+
+# Registro original pk: 54, sensor_id: 4, additional_variable_id: 54
+- model: modules.SensorVariable
+  pk: 205
+  fields:
+    sensor_id: 4
+    additional_variable_id: 54
+
+# Registro original pk: 55, sensor_id: 4, additional_variable_id: 55
+- model: modules.SensorVariable
+  pk: 206
+  fields:
+    sensor_id: 4
+    additional_variable_id: 55
+
+# Registro original pk: 56, sensor_id: 4, additional_variable_id: 56
+- model: modules.SensorVariable
+  pk: 207
+  fields:
+    sensor_id: 4
+    additional_variable_id: 56
+
+# Registro original pk: 57, sensor_id: 4, additional_variable_id: 57
+- model: modules.SensorVariable
+  pk: 208
+  fields:
+    sensor_id: 4
+    additional_variable_id: 57
+
+# Registro original pk: 58, sensor_id: [1,2,3,4,5], additional_variable_id: 58
+- model: modules.SensorVariable
+  pk: 209
+  fields:
+    sensor_id: 1
+    additional_variable_id: 58
+- model: modules.SensorVariable
+  pk: 210
+  fields:
+    sensor_id: 2
+    additional_variable_id: 58
+- model: modules.SensorVariable
+  pk: 211
+  fields:
+    sensor_id: 3
+    additional_variable_id: 58
+- model: modules.SensorVariable 
+  pk: 212
+  fields:
+    sensor_id: 4
+    additional_variable_id: 58
+- model: modules.SensorVariable
+  pk: 213
+  fields:
+    sensor_id: 5
+    additional_variable_id: 58
+
+# Registro original pk: 59, sensor_id: [1,2,3,4,5], additional_variable_id: 59
+- model: modules.SensorVariable
+  pk: 214
+  fields:
+    sensor_id: 1
+    additional_variable_id: 59
+- model: modules.SensorVariable
+  pk: 215
+  fields:
+    sensor_id: 2
+    additional_variable_id: 59
+- model: modules.SensorVariable 
+  pk: 216
+  fields:
+    sensor_id: 3
+    additional_variable_id: 59
+- model: modules.SensorVariable
+  pk: 217
+  fields:
+    sensor_id: 4
+    additional_variable_id: 59
+- model: modules.SensorVariable
+  pk: 218
+  fields:
+    sensor_id: 5
+    additional_variable_id: 59

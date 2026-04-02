@@ -1,0 +1,157 @@
+:root {
+    --blue-main: #087e99;
+    --gray-main: #424e58;
+    --blue-green-secondary: #358189;
+    --gray-secondary: #bdc5cb;
+    --white: #ffffff;
+}
+
+/* FileUpload.css */
+.container-module {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin: 20px auto;
+    font-size: .8rem;
+
+    .buttons {
+        margin-top: 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    button {
+        padding: 8px 12px;
+        border: none;
+        cursor: pointer;
+        background-color: var(--blue-green-secondary);
+        color: white;
+        border-radius: 4px;
+        &.btn-light{
+            background-color: #00000000;
+        }
+    }
+
+    button:hover {
+        background-color: var(--blue-main);
+    }
+}
+.btn-secondary{
+    p{
+        font-size: .7rem;
+        font-weight: 400;
+    }
+}
+.gray-main{
+    background: var(--gray-main) !important;
+}
+select,
+input[type="file"],
+button {
+    padding: 8px;
+    font-size: .8rem;
+    .btn-cancel{
+        background-color: #424e58;
+    }
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 500px;
+}
+
+input[type="text"]{
+    font-size: .8rem;
+}
+input[type="color"]{
+    width: 100%;height: 100%;
+}
+.color-box{
+    height: 1.2rem;
+    width: 1.2rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 0 5px;
+    content: ' ';
+}
+.active-group{
+    background-color: rgb(138, 143, 148);
+    color: #fff;
+    border-radius: .3rem;
+}
+.sample-item div{
+    padding: 0 .9rem;
+}
+.sample-list{
+    max-height: 200px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+h6 small{
+    color: rgb(129, 129, 129);
+}
+
+.form-select {
+  border-radius: .3rem;
+}
+button.btn-back{
+    padding: 0.8rem .5rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 1.56rem;
+}
+button.btn-back:hover{
+    padding: .8rem .5rem;
+    border: none;
+    cursor: pointer;
+    background-color: var(--blue-green-secondary);
+    color: white;
+    border-radius: 4px;
+    width: 1.56rem;
+}
+#react-confirm-alert{
+    z-index: 1000;
+    position: absolute;
+}
+button.btn-light {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    color: black;
+    transition: color 0.2s ease;
+}
+button.btn-light:hover,
+button.btn-light:focus,
+button.btn-light:active {
+    background: transparent !important;
+    outline: none !important;
+    box-shadow: none !important;
+    color: var(--blue-green-secondary); 
+}
+.button-group {
+    justify-content: space-between;
+    
+}
+button:disabled{
+    opacity: 0.3;
+    pointer-events: none;
+  }

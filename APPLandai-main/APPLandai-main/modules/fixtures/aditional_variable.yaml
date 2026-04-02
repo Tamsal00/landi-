@@ -1,0 +1,29 @@
+- model: modules.AditionalVariable
+  pk: 1
+  fields:
+    name: "NDVI"
+    description: "Índice de Vegetación de Diferencia Normalizada."
+
+- model: modules.AditionalVariable
+  pk: 2
+  fields:
+    name: "EVI"
+    description: "Índice de Vegetación Mejorado."
+
+- model: modules.AditionalVariable
+  pk: 3
+  fields:
+    name: "NDWI"
+    description: "Índice de Diferencia Normalizada del Agua."
+
+- model: modules.AditionalVariable
+  pk: 4
+  fields:
+    name: "Reflectancia"
+    description: "Medida de la proporción de luz reflejada por una superficie."
+
+- model: modules.AditionalVariable
+  pk: 5
+  fields:
+    name: "Temperatura"
+    description: "Medida de la temperatura de la superficie terrestre."

@@ -1,0 +1,11 @@
+- model: modules.AOIMethod
+  pk: 1
+  fields:
+    name: "Dibujar el área"
+    description: "Método que permite dibujar un área de interés (AOI) en el mapa."
+
+- model: modules.AOIMethod
+  pk: 2
+  fields:
+    name: "Cargar AOI"
+    description: "Permite cargar un archivo geográfico en formato SHP, KML o GeoJSON."

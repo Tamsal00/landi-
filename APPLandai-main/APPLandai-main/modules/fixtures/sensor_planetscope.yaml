@@ -1,0 +1,36 @@
+
+- model: modules.AditionalVariable
+  pk: 54
+  fields:
+    name: "MSAVI2"
+    description: "Índice de vegetación ajustada al suelo modificado."
+
+- model: modules.AditionalVariable
+  pk: 55
+  fields:
+    name: "MTVI2"
+    description: "Índice de vegetación triangular modificado."
+
+- model: modules.AditionalVariable
+  pk: 56
+  fields:
+    name: "TGI"
+    description: "Índice de verdor triangular."
+
+- model: modules.AditionalVariable
+  pk: 57
+  fields:
+    name: "VARI"
+    description: "Visible Índice de resistencia atmosférica."
+
+- model: modules.AditionalVariable
+  pk: 58
+  fields:
+    name: "DEM"
+    description: "Modelo Digital de Elevación 30M."
+
+- model: modules.AditionalVariable
+  pk: 59
+  fields:
+    name: "Pendiente"
+    description: "Pendiente del terreno."

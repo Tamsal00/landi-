@@ -1,0 +1,188 @@
+:root {
+  --blue-main: #087e99;
+  --gray-main: #424e58;
+  --blue-green-secondary: #358189;
+  --gray-secondary: #bdc5cb;
+  --red-danger: #e63946;
+}
+
+.homepage {
+  justify-content: center;
+  /*background-image: linear-gradient(
+      to left,
+      rgba(53, 129, 137, 0.5) 5%,
+      rgba(0, 0, 0, 0)
+    ),
+    url("../Images/Background.jpeg");*/
+  background: linear-gradient(150deg,#07202c,#087e99);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 50px;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.homepage-box {
+  background-color: #eef5f7dd;
+  border-radius: 15px;
+  max-width: 100%;
+  padding: 2rem;
+  margin-bottom: 80px;
+  width: 100%;
+  height: calc(100vh - 300px);
+  overflow-y: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: right;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.logout-icon {
+  background: none;
+  border: none;
+  color: var(--blue-main);
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+.logout-icon:hover {
+  color: var(--blue-green-secondary);
+}
+
+.create-project-button {
+  background-color: var(--gray-secondary);
+  border: none;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  margin-bottom: 20px;
+  width: 200px;
+
+}
+
+.create-project-button:hover {
+  background-color: var(--blue-green-secondary);
+}
+
+.create-project-icon {
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+main {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.projects-list {
+}
+
+.project-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.project-card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.project-card-header:hover {
+  background: #d2e1e754;
+}
+
+.project-card-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--gray-main);
+  font-weight: bold;
+}
+
+.folder-icon {
+  font-size: 2rem;
+  color: var(--blue-main);
+  cursor: pointer;
+  margin-right: 0.5rem;
+  transition: color 0.3s ease-in-out;
+}
+
+.folder-icon:hover {
+  color: var(--blue-green-secondary);
+}
+
+.project-actions {
+  margin-top: auto;
+}
+
+.edit-icon,
+.delete-icon {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+.edit-icon {
+  color: var(--gray-secondary);
+}
+
+.edit-icon:hover {
+  color: var(--blue-green-secondary);
+}
+
+.delete-icon {
+  color: var(--gray-secondary);
+}
+
+.delete-icon:hover {
+  color: var(--red-danger);
+}
+
+.error-message {
+  color: var(--red-danger);
+  font-size: 0.9rem;
+  margin-top: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.btn-primary,
+.btn-secondary {
+  background-color: var(--gray-secondary) !important;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  background-color: var(--blue-green-secondary) !important;
+}

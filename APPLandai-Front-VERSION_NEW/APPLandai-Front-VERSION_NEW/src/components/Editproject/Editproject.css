@@ -1,0 +1,119 @@
+:root {
+    --blue-main: #087e99;
+    --gray-main: #424e58;
+    --blue-green-secondary: #358189;
+    --gray-secondary: #bdc5cb;
+  }
+  
+  .edit-project-page {
+    /*background-image: linear-gradient(
+        to left,
+        rgba(53, 129, 137, 0.5) 5%,
+        rgba(0, 0, 0, 0)
+      ),
+      url("../Images/Background.jpeg");*/
+    background: linear-gradient(150deg,#07202c,#087e99);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .edit-project-box {
+    background-color: #eef5f7dd;
+    border-radius: 15px;
+    max-width: 100%;
+    padding: 2rem;
+    margin-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .edit-project-title {
+    text-align: center;
+    color: var(--gray-main);
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .edit-project-error {
+    color: var(--red-danger);
+    text-align: center;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  
+  .edit-project-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .edit-project-form label {
+    color: var(--gray-main);
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .edit-project-form input,
+  .edit-project-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--gray-secondary);
+    border-radius: 10px;
+    font-size: .8rem;
+    color: var(--gray-main);
+  }
+  
+  .edit-project-form input:focus,
+  .edit-project-form textarea:focus {
+    outline: none;
+    border-color: var(--blue-green-secondary);
+    box-shadow: 0 0 5px rgba(53, 129, 137, 0.5);
+  }
+  
+  .edit-project-buttons {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+  }
+  
+  .btn-primary {
+    background-color: var(--blue-main);
+    color: white;
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--blue-green-secondary);
+  }
+  
+  .btn-secondary {
+    background-color: var(--gray-secondary);
+    color: white;
+  }
+  
+  .btn-secondary:hover {
+    background-color: var(--blue-green-secondary);
+  }
+  
+.react-confirm-alert-overlay {
+  background: rgba(150, 150, 150, 0.5);
+}
+.react-confirm-alert-button-group button{
+  background-color: var(--blue-main);
+}
+.react-confirm-alert-button-group button:hover {
+  background-color: var(--blue-green-secondary);
+}
